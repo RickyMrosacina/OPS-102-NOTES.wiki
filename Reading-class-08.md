@@ -1,0 +1,14 @@
+Ricky Rosacina
+What is an ISO File?
+The name ISO was taken from the name of the file system used by optical media, which is usually ISO 9660. You can think of an ISO image as a complete copy of everything stored on a physical optical disc like CD, DVD, or Blu-ray disc—including the file system itself. They are a sector-by-sector copy of the disc, and no compression is used. The idea behind ISO images is that you can archive an exact digital copy of a disc, and then later use that image to burn a new disc that’s in turn an exact copy of the original. Most operating systems (and many utilities) also allow you to mount an ISO image as a virtual disc, in which case all your apps treat it as if a real optical disc were inserted.
+
+How do you write an ISO file to a CD, DVD, or removable media (like a thumb drive)?
+This document will cover How to use a bootable ISO image downloaded and methods for rendering an .iso file ready to use. Just like the old boot floppy diskettes, CD or DVD-ROM discs can boot to a DOS or other operating systems. Just copying files to a CD will not work because the CD will need a master boot record and other hidden Startup operating system files. Instead, the preferred method is to create a single file, an image of a bootable CD, called an ISO image. Most CD-ROM burning applications recognize this type of image file. Once the ISO file is burned as an image, then the new CD is a clone of the original and bootable. Besides the bootable OS, the CD will also hold the various software applications like many Seagate utilities that are downloadable in .iso image format.
+
+link: https://www.lifewire.com/how-to-burn-an-iso-image-file-to-a-dvd-2626156 https://www.lifewire.com/how-to-burn-an-iso-image-file-to-a-dvd-2626156
+
+How do you create an ISO file? helpful link [
+](https://www.wikihow.com/Create-an-ISO-File) This wikiHow teaches you how to create a disc image file (ISO) from a folder, CD, or DVD on your Mac or Windows PC. ISOs can be [mounted and run](https://www.wikihow.com/Mount-an-ISO-Image) like a CD or DVD without having to actually insert a disc into your computer. You can also [burn an ISO file to a disc](https://www.wikihow.com/Burn-ISO-Files-to-DVD) if you want to create your own running CD or DVD. You'll only be able to create an ISO from a CD or DVD if it isn't copyright-protected.
+
+How do you mount an ISO file? [helpful link](https://www.picozu.com/how-to-change-the-image-path-for-mounting-an-iso-file)
+There are many ways to mount an ISO image, but all of them require using third-party software. The most common method is to use a virtual drive program, which creates a virtual CD/DVD drive on your computer. This drive can then be used to mount the ISO image, just like a real CD/DVD drive.
